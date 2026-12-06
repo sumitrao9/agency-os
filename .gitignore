@@ -4,3 +4,7 @@ release/
 *.log
 .DS_Store
 tsconfig.node.tsbuildinfo
+
+# Python virtualenv (local only)
+.venv/
+venv/
