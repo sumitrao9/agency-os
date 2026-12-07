@@ -100,3 +100,24 @@ against it; `ruleEngine.js`, `templates.js`, and `mailer.js` have their own
 - **Hire/Consulting**: custom features, deployment, or automation workflows (authorized use only).
 
 *Built by [Sumit Yadav](https://github.com/sumitrao9). Authorized/ethical use only.*
+
+---
+
+## Product Integration: Business Operations Suite
+
+**Agency OS** is the **agency front office** in the Business Operations Suite (4 repos):
+
+| Repo | Role |
+|---|---|
+| `clientflow` | Core: Django 5 + DRF, invoices, payments, tenant isolation |
+| **agency-os** (this) | Front office: Electron, leads, escalation, follow-up automation |
+| `Arix` | Workbench shell: 58 services, typed IPC, automation console |
+| `job-hunter-os` | Applied workflow: discovery, matching, approval gate before submit |
+
+**Integration surface:**
+- ClientFlow's `/api/clients/` as single client record; Agency OS creates client on lead conversion
+- Arix's IPC/automation console reused as desktop shell for Job Hunter OS
+- Shared local-first data policy (nothing leaves machine without approval)
+- Unified Electron update channel and installer
+
+**Compatible versions:** `agency-os@1.12.0` (tests not yet run by this session)
