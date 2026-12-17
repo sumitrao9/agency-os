@@ -5,6 +5,12 @@ release/
 .DS_Store
 tsconfig.node.tsbuildinfo
 
+# Environment (local secrets — never commit)
+.env
+.env.local
+.env.*.local
+!.env.example
+
 # Python virtualenv (local only)
 .venv/
 venv/
