@@ -126,3 +126,17 @@ against it; `ruleEngine.js`, `templates.js`, and `mailer.js` have their own
 - Unified Electron update channel and installer
 
 **Compatible versions:** `agency-os@1.12.0` (tests not yet run by this session)
+
+## Recruiter Quick-Check
+
+### Try it live
+```bash
+npm install && npm start
+# Electron app launches with local SQLite + extension connector on localhost:8420
+```
+
+### How to contribute
+See [CONTRIBUTING.md](./CONTRIBUTING.md). Issues labeled `good first issue` + `help wanted` are starter-friendly — comment before starting.
+
+### Stay live
+Designed to run via `npm start` and stay up for review. CI runs on every push.
