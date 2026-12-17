@@ -1,5 +1,10 @@
 # Agency OS — MVP
 
+[![CI](https://github.com/sumitrao9/agency-os/actions/workflows/ci.yml/badge.svg)](https://github.com/sumitrao9/agency-os/actions/workflows/ci.yml)
+[![License](https://img.shields.io/badge/license-UNLICENSED-lightgrey)](LICENSE)
+![Electron](https://img.shields.io/badge/electron-43-blue)
+![TypeScript](https://img.shields.io/badge/TypeScript-5-3178c6)
+
 The desktop half of the Sy Leads Scraper system. The Chrome/Firefox extension
 collects leads; this app is where you work them.
 
